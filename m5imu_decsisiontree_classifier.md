@@ -21,7 +21,7 @@ The dataset was split into Train / Validation / Test (60% / 20% / 20%).
 
 ## 2. Decision Tree Structure
 
-<img width="2000" height="900" alt="decision_tree_dt" src="https://github.com/user-attachments/assets/7b91c508-308c-458e-84fb-784375343ba8" />
+<img width="2200" height="900" alt="decision_tree_dt" src="https://github.com/user-attachments/assets/7b91c508-308c-458e-84fb-784375343ba8" />
 
 The optimal tree depth was selected using validation log-loss.
 Key observations:
