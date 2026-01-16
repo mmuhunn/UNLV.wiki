@@ -53,17 +53,11 @@ Aggregates data from multiple local masters
 
 Step-by-Step Procedure
 1. Enable I2C on Raspberry Pi
-bash
-코드 복사
 sudo raspi-config
 # Interface Options → I2C → Enable
 2. Install Required Libraries
-bash
-코드 복사
 pip3 install adafruit-circuitpython-pct2075 paho-mqtt
 3. MQTT Broker Setup (Raspberry Pi)
-bash
-코드 복사
 sudo apt update
 sudo apt install mosquitto mosquitto-clients
 sudo systemctl enable mosquitto
@@ -83,14 +77,10 @@ Humidity
 
 Topic example:
 
-bash
-코드 복사
 iot/m5core2/sensor
 5. Raspberry Pi Subscriber (Local Master)
 Run the MQTT consumer script:
 
-bash
-코드 복사
 python3 mqtt_consumer_avg.py
 This script:
 
@@ -109,13 +99,9 @@ Integrate a temperature-only sensor (PCT2075) into the same MQTT pipeline, maint
 Publisher Setup (Raspberry Pi)
 Edit MQTT broker address in:
 
-bash
-코드 복사
 rpi_publisher_pct2075.py
 Run:
 
-bash
-코드 복사
 python3 rpi_publisher_pct2075.py
 Published fields:
 
